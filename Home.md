@@ -1,11 +1,13 @@
 Welcome to the A-Step wiki!
-We are just getting started!
+We are just getting started! 
+
+This repository is to collect resources to help research and development that is more inclusive. You can discuss issues here, and submit research or AT.
 
 Quick links: [[Lists of assistive technology]], [[https://github.com/lseeman/A-Step/issues/new an issue in our GitHub]].
 
 Coming soon:  [[Channels]], [[Useful API's and supporting technologies]]
 
-This repository is to collect resources to help research and development that is more inclusive. You can discuss issues here, and submit research or AT.
+
 
 This is an open-access resource platform for best and emerging practice, discussion, collaboration and to collect resources that may help developers and researchers include:
 
