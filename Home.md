@@ -1,4 +1,5 @@
-![[File:a-step| upright=0.1|link=https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg |alt=advancing Social Inclusion through Technology and Empowerment (a-STEP) ][(https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg)
+![A step | upright=0.1](https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg)
+
 
 # Welcome to the A-Step wiki!
 We are just getting started! 
