@@ -6,7 +6,7 @@ We are just getting started!
 
 This repository is to collect resources to help research and development that is more inclusive. You can discuss issues here, and submit research or AT.
 
-** [[Lists of assistive technology]] | [Issues in github](https://github.com/lseeman/A-Step/issues/) **
+**[[Lists of assistive technology]] | [Issues in github](https://github.com/lseeman/A-Step/issues/)**
 
 Coming soon:  [[Channels]], [[Useful API's and supporting technologies]]
 
