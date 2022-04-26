@@ -1,3 +1,4 @@
+<a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="48" width="48" ></a>
 ![A step ](https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg width="200")
 
 
