@@ -1,4 +1,4 @@
-![A step |upright=0.1|](https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg)
+![A step ](https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg| width=100)
 
 
 # Welcome to the A-Step wiki!
@@ -6,7 +6,7 @@ We are just getting started!
 
 This repository is to collect resources to help research and development that is more inclusive. You can discuss issues here, and submit research or AT.
 
-****Quick links: [[Lists of assistive technology]], [[https://github.com/lseeman/A-Step/issues/new an issue in our GitHub]].
+**Quick links: [[Lists of assistive technology]], [[https://github.com/lseeman/A-Step/issues/new an issue in our GitHub]].**
 
 Coming soon:  [[Channels]], [[Useful API's and supporting technologies]]
 
@@ -30,7 +30,7 @@ You can also see our website www.a-step-action.eu .
 
 ***
 
-![EU flag](https://www.a-step-action.eu/wp-content/uploads/2021/07/flag_yellow_low-300x201-1.jpg) COST ACTION 19104
+![EU flag](https://www.a-step-action.eu/wp-content/uploads/2021/07/flag_yellow_low-300x201-1.jpg| width=25) COST ACTION 19104
 Funded by the Horizon 2020 Framework Programme of the European Union
 
 info@a-step-action.eu
