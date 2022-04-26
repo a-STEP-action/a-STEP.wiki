@@ -1,4 +1,4 @@
-![A step | upright=0.1](https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg)
+![A step |upright=0.1|](https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg)
 
 
 # Welcome to the A-Step wiki!
