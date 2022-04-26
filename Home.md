@@ -1,4 +1,4 @@
-![advancing Social Inclusion through Technology and Empowerment” (a-STEP) website](https://www.a-step-action.eu/)
+![advancing Social Inclusion through Technology and Empowerment” (a-STEP) ](https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg)
 # Welcome to the A-Step wiki!
 We are just getting started! 
 
