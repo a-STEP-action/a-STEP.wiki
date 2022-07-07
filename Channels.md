@@ -13,7 +13,7 @@ Users are the experts on what works for them.
 ## Suggested channels
 
 
-Channel Name or label | Contact address | Type: Care givers, end- users, teachers, relatives, parents, friends researchers, colleagues, HR,  developers, experts, | Disability focus | Country and language  (put in International if appropriate) | Link | Proposed by | Status(suggested, proposed confirmed)
+Channel Name or label | Contact address | Type* | Disability focus | Country and language  (put in International if appropriate) | Link | Proposed by | Status(suggested, proposed confirmed)
 -- | -- | -- | -- | -- | -- | -- | --
 COGNITIVE ACCESSIBILITY COMMUNITY GROUP | public-coga-community@w3.org | end- users, researchers,developers, experts | Cognitive and learning disabilities,Mental health | International, meetings are in English | https://www.w3.org/community/coga-community/ | Lisa Seeman | proposed
 Association for assistive technologies “Open the windows” | contact@openthewindows.org | Care givers, end-users, teachers, experts | Broad focus | Macedonia | https://openthewindows.org/en | Branislav Gerazov | proposed
@@ -32,6 +32,8 @@ Konekt | info@konekt.be | Professionals, end users | Intellectual disability (au
 Autisme Centraal | info@autismecentraal.com | Professionals, educators | Autism | Belgium (Flanders), Dutch | https://www.autismecentraal.com/public/index.asp?lang=NL&pid=0 | Ineke Schuurman | proposed
 Autismo Castilla y León | direcciontecnica@autismocastillayleon.com | Parents and professionals | Autism | Spain (Castilla y León) | http://autismocastillayleon.com/ | Gerardo Herrera | Proposed
 
+
+Types include: Care givers, end- users, teachers, relatives, parents, friends researchers, colleagues, HR,  developers, experts
 
 ## Similar lists 
 * https://live-it.azurewebsites.net/Toolkit/SearchToolkit 
