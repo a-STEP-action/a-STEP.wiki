@@ -2,7 +2,7 @@
 
 # Supporting technologies that help technology that help the Neurodiverse Community
 
-# Draft 0.1 
+## Draft 0.1 
 This is a work in progress - please feel free to add more information
 
 We are all aware that technology is changing fast. With new paradigms comes new potential  for inclusion beyond  what we typically think of as accessibility. For example, artificial intelligence (AI) may be used to  help people with disabilities. Many platforms are available, however developers and researches may have trouble accessing them or be unaware of their potential to help people with disabilities. 
