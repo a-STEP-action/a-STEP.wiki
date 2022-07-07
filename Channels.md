@@ -1,4 +1,4 @@
- <a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="100" width="200" ></a>
+ <a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="50" width="100" ></a>
 
 
 # (Inter) National Communication Channels for users with learning and cognitive disabilities  
