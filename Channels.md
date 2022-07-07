@@ -2,7 +2,7 @@
 
 
 # (Inter) National Communication Channels for users with learning and cognitive disabilities  
-# Draft 0.1 
+**Draft 0.1 **
 This is a work in progress - please feel free to add more information
 
 This resource is for researchers, or developers who want to contact or involve groups/networks for users with learning and cognitive disabilities.  
