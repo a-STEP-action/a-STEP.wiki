@@ -2,7 +2,7 @@
 
 
 # Welcome to the A-Step wiki!
-[[Lists of assistive technology]] | [Issues in github](https://github.com/lseeman/A-Step/issues/)  |  [[End User channels you can use]] |  [[Useful API's and supporting technologies]]
+[[Lists of assistive technology]] | [Issues in github](https://github.com/lseeman/A-Step/issues/)  |  [[Channels]] |  [[Useful API's and supporting technologies]]
 
 We are just getting started! 
 
