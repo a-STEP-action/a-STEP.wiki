@@ -2,7 +2,7 @@
 
 
 # Welcome to the A-Step wiki!
-**[[Lists of assistive technology]] | [Issues in github](https://github.com/lseeman/A-Step/issues/)  |  [[Channels]] ** 
+[[Lists of assistive technology]] | [Issues in github](https://github.com/lseeman/A-Step/issues/)  |  [[Channels]] 
 
 We are just getting started! 
 
