@@ -9,7 +9,7 @@ Lists of assistive technology (AT) and supporting tools
 * [assistive tech map](https://assistivetechmap.org/)
 * [eastin](http://www.eastin.eu/en/searches/Products/Index)
 * [AT visor](https://www.atvisor.ai/en/catalog/category)
-* The [WHO list of assistive technology](https://www.who.int/phi/implementation/assistive_technology/EMP_PHI_2016.01/en/)
+* [WHO list of assistive technology](https://www.who.int/phi/implementation/assistive_technology/EMP_PHI_2016.01/en/)
 * [Live It - project](https://liveit-project.eu/)
 
 Other assistive technology (AT)
