@@ -7,7 +7,7 @@ To add a resources, write [[https://github.com/lseeman/A-Step/issues/new an issu
 Lists of assistive technology (AT) and supporting tools
 * [techmatrix](https://techmatrix.org/)
 * [assistive tech map](https://assistivetechmap.org/)
-* [eastin](http://www.eastin.eu/en/searches/Products/Index
+* [eastin](http://www.eastin.eu/en/searches/Products/Index)
 * [AT visor](https://www.atvisor.ai/en/catalog/category)
 * The [WHO list of assistive technology](https://www.who.int/phi/implementation/assistive_technology/EMP_PHI_2016.01/en/)
 * [Live It - project](https://liveit-project.eu/)
