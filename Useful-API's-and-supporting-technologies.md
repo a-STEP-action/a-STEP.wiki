@@ -1,6 +1,6 @@
  <a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="50" width="100" ></a>
 
-# Supporting technologies that help technology that help the Neurodiverse Community
+# Supporting technologies that help the Neurodiverse Community
 
 ## Draft 0.1 
 This is a work in progress - please feel free to add more information
