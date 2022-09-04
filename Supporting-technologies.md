@@ -1,16 +1,20 @@
- <a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="50" width="100" ></a>
+<a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="100" width="200" ></a>
+
+<br>
+<br>
+<br>
 
 # Supporting technologies that help the Neurodiverse Community
 
 ## Draft 0.1 
-This is a work in progress - please feel free to add more information
+This is a work in progress - please feel free to add more information by raising an [Issue](https://github.com/a-STEP-action/a-STEP/issues)
 
 We are all aware that technology is changing fast. With new paradigms comes new potential  for inclusion beyond  what we typically think of as accessibility. For example, artificial intelligence (AI) may be used to  help people with disabilities. Many platforms are available, however developers and researches may have trouble accessing them or be unaware of their potential to help people with disabilities. 
 
 This work identifies potentially helpful technologies.
 
- It will help researchers, developers and others to know what is available and  integrate the potential of new technology into their projects. 
-We are working with coga community to maintain this information.
+ It will help researchers, developers and others to know what is available and integrate the potential of new technology into their projects. 
+We are working with the [COGA Community Group](https://www.w3.org/community/coga-community/) to maintain this information.
 
 
 Program Name | By | Key points | Contact person | Notes | Languages supported
@@ -35,11 +39,9 @@ Are there topics you would like a town hall meeting to cover?
 * Automated UI simplification (from Rain)
 * Plain language and internationalization (from Rain and Lisa)
 
-
-
 ***
 
-<img src="https://www.a-step-action.eu/wp-content/uploads/2021/07/flag_yellow_low-300x201-1.jpg" alt="EU Flag" align="left" height="48" width="48" > COST ACTION 19104
+<img src="https://www.a-step-action.eu/wp-content/uploads/2021/07/flag_yellow_low-300x201-1.jpg" alt="EU Flag" align="left" height="50" width="75" > COST ACTION 19104
 Funded by the Horizon 2020 Framework Programme of the European Union
-
-info@a-step-action.eu
+<br>
+<br>
