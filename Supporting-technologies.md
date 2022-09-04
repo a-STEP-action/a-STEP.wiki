@@ -21,8 +21,8 @@ Program Name | By | Key points | Contact person | Notes | Languages supported
 -- | -- | -- | -- | -- | --
 Natural language voices in read aloud, Cloud Natural Languages and Cloud Translation | Google | Language and regional accent selection | Rain | https://www.engadget.com/chrome-os-select-to-speak-natural-voices-195026668.html | Many
 Azure Cognitive Services | Microsoft | A variety of features like speaker recognition, face and emotion recognition, etc. |   | https://azure.microsoft.com/en-us/services/cognitive-services/Seeing AI and Microsoft Translator are built on this, among many others | Many, not just Western
-Action Blocks | Google | Single tap actions on Android | Rain | g.co/actionblocks | English, French, Italian, Japanese, Spanish, German
-Action Blocks speaking blocks (lightweight AAC) | Google | Single tap on home screen button to speak pre-prorgramed phrases | Rain | g.co/actionblocks | English, French, Italian, Japanese, Spanish, German
+Action Blocks | Google | Single tap actions on Android | Rain | [g.co/actionblocks](g.co/actionblocks) | English, French, Italian, Japanese, Spanish, German
+Action Blocks speaking blocks (lightweight AAC) | Google | Single tap on home screen button to speak pre-prorgramed phrases | Rain | [g.co/actionblocks](g.co/actionblocks) | English, French, Italian, Japanese, Spanish, German
 Project Euphonia | Google | Helping people with complex speech be understood by voice interfaces | Rain | https://sites.research.google/euphonia/about/ | EnglishJapaneseHindi
 TBA re: reading accessibility | Google | More info coming soon | Rain |   |  
 TBA re: fine motor control | Google | More info coming soon | Rain |   |  
