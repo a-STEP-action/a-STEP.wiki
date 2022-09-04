@@ -1,8 +1,10 @@
 <a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="100" width="200" ></a>
 
+<br>
+<br>
+<br>
 
 # Welcome to the a-STEP Wiki!
-#
 [Lists of AT](https://github.com/a-STEP-action/a-STEP/wiki/Lists-of-assistive-technology) | [[Channels]] |  [Useful APIs and tech](https://github.com/a-STEP-action/A-Step/wiki/Useful-API's-and-supporting-technologies) | [Contribute](https://github.com/lseeman/a-STEP/issues/)  | [Discuss](https://github.com/a-STEP-action/a-STEP/discussions) 
 
 This repository is to collect resources to help research and development that is more inclusive. You can discuss issues here, and submit research or AT.
