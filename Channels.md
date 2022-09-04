@@ -1,5 +1,8 @@
- <a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="50" width="100" ></a>
+<a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="100" width="200" ></a>
 
+<br>
+<br>
+<br>
 
 # (Inter) National Communication Channels for users with learning and cognitive disabilities 
  
@@ -41,10 +44,9 @@ Types include: Care givers, end- users, teachers, relatives, parents, friends 
 ## Similar lists 
 * https://live-it.azurewebsites.net/Toolkit/SearchToolkit 
 
-
 ***
 
-<img src="https://www.a-step-action.eu/wp-content/uploads/2021/07/flag_yellow_low-300x201-1.jpg" alt="EU Flag" align="left" height="48" width="48" > COST ACTION 19104
+<img src="https://www.a-step-action.eu/wp-content/uploads/2021/07/flag_yellow_low-300x201-1.jpg" alt="EU Flag" align="left" height="50" width="75" > COST ACTION 19104
 Funded by the Horizon 2020 Framework Programme of the European Union
-
-info@a-step-action.eu
+<br>
+<br>
