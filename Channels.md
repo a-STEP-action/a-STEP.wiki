@@ -5,7 +5,7 @@
  
 ## Draft 0.1
 
-This is a work in progress - please feel free to add more information
+This is a work in progress - please feel free to propose new channels via creating a new [Issue](https://github.com/a-STEP-action/a-STEP/issues). 
 
 This resource is for researchers, or developers who want to contact or involve groups/networks for users with learning and cognitive disabilities.  
 
@@ -41,14 +41,6 @@ Types include: Care givers, end- users, teachers, relatives, parents, friends 
 ## Similar lists 
 * https://live-it.azurewebsites.net/Toolkit/SearchToolkit 
 
-
-
-## Communication Mechanisms Suggestions 
-* Google groups
-* Google docs
-* Zoom meeting
-* Work with coga community 
-* Only invite to meetings if it is relevant to them
 
 ***
 
