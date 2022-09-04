@@ -1,8 +1,9 @@
 <a href="https://www.a-step-action.eu"><img src="https://www.a-step-action.eu/wp-content/uploads/2021/08/Asset-3.svg" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="100" width="200" ></a>
 
 
-# Welcome to the A-Step wiki!
-[[Lists of assistive technology]] | [Issues in github](https://github.com/lseeman/A-Step/issues/)  |  [[Channels]] |  [[Useful API's and supporting technologies]]
+# Welcome to the a-STEP Wiki!
+#
+[Lists of AT](https://github.com/a-STEP-action/a-STEP/wiki/Lists-of-assistive-technology) | [[Channels]] |  [Useful APIs and tech](https://github.com/a-STEP-action/A-Step/wiki/Useful-API's-and-supporting-technologies) | [Contribute](https://github.com/lseeman/a-STEP/issues/)  | [Discuss](https://github.com/a-STEP-action/a-STEP/discussions) 
 
 We are just getting started! 
 
@@ -17,9 +18,9 @@ This is an open-access resource platform for best and emerging practice, discuss
 * autism spectrum disorder (ASD); and/or
 * intellectual disability (ID).
 
-It part of COST Action “advancing Social Inclusion through Technology and Empowerment" (a-STEP) It is an interdisciplinary, intersectoral pan-European and beyond, network which will enhance social inclusion and empowerment of individuals with Autism Spectrum Disorder (ASD) and/or Intellectual Disability (ID).
+It's part of the COST Action “advancing Social Inclusion through Technology and Empowerment" (a-STEP). It is an interdisciplinary, intersectoral pan-European and beyond, network which will enhance social inclusion and empowerment of individuals with Autism Spectrum Disorder (ASD) and/or Intellectual Disability (ID).
 
-We also will soon have a google discussion forum with users, to help you brainstorm your ideas. See https://groups.google.com/g/a-step
+Discussions We also have a Google discussion forum with users, to help you brainstorm your ideas. See https://groups.google.com/g/a-step
 
 You can also see our website www.a-step-action.eu .
 
