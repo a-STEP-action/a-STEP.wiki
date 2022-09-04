@@ -1,8 +1,8 @@
-This page is a place to collect resources that may helps  people with learning and cognitive disabilities and age related forgetfulness us the Web. 
+This page is a place to collect resources that may help people with learning and cognitive disabilities and age related forgetfulness us the Web. 
 
 This is not endorsement!
 
-To add a resources, write [[https://github.com/lseeman/A-Step/issues/new an issue in our GitHub]].
+To add a resources, write create an [Issue](https://github.com/a-STEP-action/a-STEP/issues/).
 
 Lists of assistive technology (AT) and supporting tools
 * [techmatrix](https://techmatrix.org/)
