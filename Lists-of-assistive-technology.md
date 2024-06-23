@@ -5,7 +5,7 @@
 <br>
 
 # Lists of assistive technology
-This page is a place to collect resources that may help people with learning and cognitive disabilities and age related forgetfulness us the Web. 
+This page is a place to collect resources that may help people with learning and cognitive disabilities and age related forgetfulness to use the Web. 
 
 This is not endorsement!
 
