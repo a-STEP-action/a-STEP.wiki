@@ -35,7 +35,7 @@ For convenience, we also have a Google discussion forum at https://groups.google
 
 ***
 
-<img src="https://github.com/a-STEP-action/a-STEP/blob/main/logos/eu_flag.png" alt="EU Flag" align="left" height="50" width="75" > COST ACTION 19104
+<img src="https://github.com/a-STEP-action/a-STEP/blob/main/logos/eu_flag.png" alt="EU Flag" align="left" height="50" width="50" > COST ACTION 19104
 Funded by the Horizon 2020 Framework Programme of the European Union
 <br>
 <br>
