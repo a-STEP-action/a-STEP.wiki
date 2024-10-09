@@ -1,4 +1,4 @@
-<a href="https://www.a-step-action.eu"><img src="https://github.com/a-STEP-action/a-STEP/blob/main/logos/astep_logo_text.png" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="100" width="200" ></a>
+<a href="https://www.a-stepaction.eu/"><img src="https://github.com/a-STEP-action/a-STEP/blob/main/logos/astep_logo_text.png" alt = " a-step advancing Social Inclusion through Technology and Empowerment"  align="left" height="100" width="200" ></a>
 
 <br>
 <br>
@@ -40,6 +40,6 @@ Funded by the Horizon 2020 Framework Programme of the European Union
 <br>
 <br>
 
-Contact us via e-mail at info@a-step-action.eu
+Contact us via e-mail at info@a-stepaction.eu
 
 
