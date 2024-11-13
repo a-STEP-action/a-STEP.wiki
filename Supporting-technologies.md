@@ -6,15 +6,15 @@
 
 # Supporting technologies that help the Neurodiverse Community
 
-## Draft 0.1 
-This is a work in progress - please feel free to add more information by raising an [Issue](https://github.com/a-STEP-action/a-STEP/issues)
-
 We are all aware that technology is changing fast. With new paradigms comes new potential  for inclusion beyond  what we typically think of as accessibility. For example, artificial intelligence (AI) may be used to  help people with disabilities. Many platforms are available, however developers and researches may have trouble accessing them or be unaware of their potential to help people with disabilities. 
 
 This work identifies potentially helpful technologies.
 
- It will help researchers, developers and others to know what is available and integrate the potential of new technology into their projects. 
+It will help researchers, developers and others to know what is available and integrate the potential of new technology into their projects. 
+
 We are working with the [COGA Community Group](https://www.w3.org/community/coga-community/) to maintain this information.
+
+This is a work in progress - please feel free to add more information by raising an [Issue](https://github.com/a-STEP-action/a-STEP/issues)
 
 
 Program Name | By | Key points | Contact person | Notes | Languages supported
