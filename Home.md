@@ -15,7 +15,7 @@ This is an open-access resource platform for best and emerging practice, discuss
 * people with learning and cognitive disabilities;
 * specific learning disabilities,
 * age related forgetfulness;
-* autism spectrum disorder (ASD); and/or
+* Autism spectrum disorder (ASD); and/or
 * intellectual disability (ID).
 
 It's part of the [COST Action “advancing Social Inclusion through Technology and Empowerment" (a-STEP)](www.a-step-action.eu). It is an interdisciplinary, intersectoral pan-European and beyond, network which will enhance social inclusion and empowerment of individuals with Autism Spectrum Disorder (ASD) and/or Intellectual Disability (ID).

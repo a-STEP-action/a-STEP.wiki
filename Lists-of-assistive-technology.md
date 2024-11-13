@@ -18,10 +18,15 @@ Lists of assistive technology (AT) and supporting tools
 * [AT visor](https://www.atvisor.ai/en/catalog/category)
 * [WHO list of assistive technology](https://www.who.int/phi/implementation/assistive_technology/EMP_PHI_2016.01/en/)
 * [Live It - project](https://liveit-project.eu/)
+* [LibTech](https://libtech.gigaoctets.com/) (in French)
+* [UNICEF Portal - Apps](https://www.unicef.org/appcatalogue/)
 
 Other assistive technology (AT)
 * [Dyscalculator App](https://play.google.com/store/apps/details?id=com.elishevas.dyscalculator&hl=en&gl=US) -
 helps people with dyscalculia through day-to-day life by calculating time, money, counting change, cooking measurements and doing basic math calculations.
+* C-Eye® PRO by [AssisTech](www.assistech.eu)
+ - 
+eye-tracking technology, neurorehabilitation, AAC, assessment of the state of consciousness, patented device. Languages supported: Polish, English, German, Spanish, Russian, Chinese.
 
 ***
 
