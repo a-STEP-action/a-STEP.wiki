@@ -20,8 +20,6 @@ For a geographical presentation of these channels click [here](https://github.co
 
 Channel Name or label | Contact address | Type | Disability focus | Country and language | Link | Proposed by | Status 
 -- | -- | -- | -- | -- | -- | -- | --
-FPDA - Federação Portuguesa de Autismo | fpda@fpda.pt; Rua José Luís Garcia Rodrigues, Bairro do Alto da Ajuda, 1300 - 565 Lisboa, Portugal | Federation of associations for people on the ASD | Autism | Portugal / Portuguese | https://www.fpda.pt/ | Pedro Encarnação | proposed 
-HUMANITAS Federação Portuguesa para a Deficiência Mental | humanitas@humanitas.org.pt; Praça de Londres, 9 – 4º Esq., 1000-192 Lisboa, Portugal | Federation of associations for persons with cognitive disabilities | Cognitive disabilities | Portugal / Portuguese | https://humanitas.org.pt/ | Pedro Encarnação | proposed
 Cognitive Accessibility Community Group | public-coga-community@w3.org | end- users, researchers,developers, experts | Cognitive and learning disabilities,Mental health | International, meetings are in English | https://www.w3.org/community/coga-community/ | Lisa Seeman | proposed
 Association for assistive technologies “Open the windows” | contact@openthewindows.org | Care givers, end-users, teachers, experts | Broad focus | Macedonia | https://openthewindows.org/en | Branislav Gerazov | proposed
 Hungarian National Autistic Association | info@esoember.hu | Care givers, end- users, teachers, researchers,developers, experts, parents, friends ect… | Autism | Hungarian (not English!) | https://aosz.hu/ | Cecilia Sik-Lanyi | proposed
@@ -43,6 +41,8 @@ Autism Praxis Infinity Solutions (APIS) | Limassol, Cyprus, apis.nonprofit@gmail
 Cyprus Autism Association | Gastrion 4, Limassol, Cyprus, marketing@autismsociety.org.cy | parents | Autism | Cyprus, Greek & English | https://www.facebook.com/people/Cyprus-Autism-Association/100068993328437/ | Katerina Mavrou | NGO |
 The Bulgarian Association for People with Intellectual Disabilities (BAPID) | 1000 Sofia, Lavele St. 10, fl. 4, apartment 16 | National network of parent organizations | Intellectual Disabilities | Bulgaria, Bulgarian | https://bapid.com/bapid/ | Snezhanka Kostova | NGO |
 Association Autism Today | 1138 Sofia, Sq. "Gorublyane", 2 "Vitosha" St | Аssociation | Autism | Bulgaria, Bulgarian | www.autismtoday-bg.eu | Snezhanka Kostova | NGO |
+FPDA - Federação Portuguesa de Autismo | fpda@fpda.pt; Rua José Luís Garcia Rodrigues, Bairro do Alto da Ajuda, 1300 - 565 Lisboa, Portugal | Federation of associations for people on the ASD | Autism | Portugal / Portuguese | https://www.fpda.pt/ | Pedro Encarnação | proposed 
+HUMANITAS Federação Portuguesa para a Deficiência Mental | humanitas@humanitas.org.pt; Praça de Londres, 9 – 4º Esq., 1000-192 Lisboa, Portugal | Federation of associations for persons with cognitive disabilities | Cognitive disabilities | Portugal / Portuguese | https://humanitas.org.pt/ | Pedro Encarnação | proposed
 
 
 Types include: Care givers, end-users, teachers, relatives, parents, friends researchers, colleagues, HR,  developers, experts
