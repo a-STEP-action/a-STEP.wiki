@@ -5,7 +5,7 @@
 <br>
 
 
-# Selected a-STEP Action Deliverables
+# a-STEP Action Deliverables
 
 This is a selection of the deliverables output from the a-STEP COST Action. The full list of deliverables can also be found on the [Action's website](https://www.a-stepaction.eu/deliverables/).
 
