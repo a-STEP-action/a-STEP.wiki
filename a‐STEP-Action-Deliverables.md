@@ -9,14 +9,15 @@
 
 These are a selection of the deliverables output from the a-STEP COST Action. They can also be found on the [action's website](https://www.a-stepaction.eu/deliverables/).
 
-## D2.1 Summary report of systematic reviews and meta-analyses
+### D2.1 Summary report of systematic reviews and meta-analyses
 Synthesize current knowledge on AT applications through comprehensive systematic reviews and
 meta-analyses to evaluate the appropriateness, effectiveness, feasibility and sustainability of existing
 AT. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D2-1_Systematic-review-report.pdf)
 
-## D2.2 Reports of best practices
+### D2.2 Reports of best practices
 Integrate a framework of best practices related to AT applications. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D2-2_Report_Best_Practices.pdf)
-## D2.3 Report summarizing Delphi study
+
+### D2.3 Report summarizing Delphi study
 Design and implement a Delphi study and focus groups with all stakeholders to understand a
 range of perspectives and preferences in relation to AT within education and employment context. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D2-3_Delphi_study_report.pdf)
 ## D3.1 Consensus document of framework
