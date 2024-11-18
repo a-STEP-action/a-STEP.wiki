@@ -5,7 +5,7 @@
 <br>
 
 # Welcome to the a-STEP Wiki!
-[Lists of AT](https://github.com/a-STEP-action/a-STEP/wiki/Lists-of-assistive-technology) | [[Channels]] |  [Supporting tech](https://github.com/a-STEP-action/a-STEP/wiki/Supporting-technologies) | [Contribute](https://github.com/lseeman/a-STEP/issues/)  | [Discuss](https://github.com/a-STEP-action/a-STEP/discussions) 
+[Lists of AT](https://github.com/a-STEP-action/a-STEP/wiki/Lists-of-assistive-technology) | [[Channels]] |  [Supporting](https://github.com/a-STEP-action/a-STEP/wiki/Supporting-technologies) |   [Deliverables](https://github.com/a-STEP-action/a-STEP/wiki/a-STEP_Action_Deliverables) | [Contribute](https://github.com/lseeman/a-STEP/issues/)  | [Discuss](https://github.com/a-STEP-action/a-STEP/discussions) 
 
 This repository is to collect resources to help research and development that is more inclusive. You can discuss issues here, and submit research or AT.
 
