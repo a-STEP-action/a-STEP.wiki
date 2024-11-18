@@ -5,9 +5,9 @@
 <br>
 
 
-# Action Deliverables
+# Selected a-STEP Action Deliverables
 
-These are a selection of the deliverables output from the a-STEP COST Action. They can also be found on the [action's website](https://www.a-stepaction.eu/deliverables/).
+This is a selection of the deliverables output from the a-STEP COST Action. The full list of deliverables can also be found on the [Action's website](https://www.a-stepaction.eu/deliverables/).
 
 ### D2.1 Summary report of systematic reviews and meta-analyses
 Synthesize current knowledge on AT applications through comprehensive systematic reviews and
@@ -50,8 +50,8 @@ Prepare education plan and materials for public.
 
 ---
 
-### D5.7 A whitepaper 
-Regular engagement with policymakers to develop a white paper roadmap. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D5-7_a-STEP_White_Paper.pdf)
+### D5.7 a-STEP whitepaper 
+Regular engagement with policymakers to develop a whitepaper. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D5-7_a-STEP_White_Paper.pdf)
 
 ***
 
