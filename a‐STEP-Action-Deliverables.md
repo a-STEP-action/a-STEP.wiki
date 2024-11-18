@@ -20,20 +20,26 @@ Integrate a framework of best practices related to AT applications. [pdf](https:
 ### D2.3 Report summarizing Delphi study
 Design and implement a Delphi study and focus groups with all stakeholders to understand a
 range of perspectives and preferences in relation to AT within education and employment context. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D2-3_Delphi_study_report.pdf)
-## D3.1 Consensus document of framework
+
+---
+
+### D3.1 Consensus document of framework
 Create a general framework of best practices in relation to inclusive design and participatory action
 research to guide the design, development and deployment of AT and reduce potential AT
 abandonment. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D3-1_Consensus_document_on_Framework.pdf)
-## D3.2 Outline of roadmap
+### D3.2 Outline of roadmap
 Provide a joint roadmap to outline the plan to reach short-term and long-term goals through the
 use of AT solutions and provide key information to help organizations, industry and policymakers
 make informed decisions around AT investments, including new technological discoveries and
 priorities. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D3-2_Roadmap.pdf)
 
-## D3.3 AT toolkits
+### D3.3 AT toolkits
 Create online AT toolkits for stakeholders and policymakers to implement best practices and
 policy in a more systematic manner. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D3-3_AT_Toolkits.pdf)
-## D4.2 Education plan and materials
+
+---
+
+### D4.2 Education plan and materials
 Prepare education plan and materials for public.
 1. Introduction [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D4-2_1_Introduction_AT.pdf)
 2. Definition and Categories [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D4-2_2_Definition_AT.pdf)
@@ -42,7 +48,9 @@ Prepare education plan and materials for public.
 5. Lessons for Psychologists [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D4-2_5_Lessons_for_Psychologists.pdf)
 6. Lessons for Developers [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D4-2_6_Lessons_for_Developers.pdf)
 
-## D5.7 A whitepaper 
+---
+
+### D5.7 A whitepaper 
 Regular engagement with policymakers to develop a white paper roadmap. [pdf](https://github.com/a-STEP-action/a-STEP/blob/main/deliverables/D5-7_a-STEP_White_Paper.pdf)
 
 ***
