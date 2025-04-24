@@ -19,7 +19,7 @@ Lists of assistive technology (AT) and supporting tools
 * [WHO list of assistive technology](https://www.who.int/phi/implementation/assistive_technology/EMP_PHI_2016.01/en/)
 * [Live It - project](https://liveit-project.eu/)
 * [UNICEF Portal - Apps](https://www.unicef.org/appcatalogue/)
-* [LibTech](https://libtech.gigaoctets.com/) (in French) - The website was created by two autistic designers that was part of the idea. Another webdesign bureau will do another round of optimization on it in the near future.
+* [LibTech](https://libtech.gigaoctets.com/) (in French) - an ongoing, collective effort carried out annually by Master's students in Cognitive Sciences at the University of Bordeaux, France. The project aims to have students work collaboratively on the theme of disability and technology.
 * [NDhacks](http://www.ndhacks.nl/) (in Dutch) - a beta website created by two autistic designers within the [DesignYourLives](http://www.designyourlives.site/) project.
 
 Other assistive technology (AT)
